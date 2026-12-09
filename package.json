@@ -1,0 +1,26 @@
+{
+  "name": "belajar_ray",
+  "version": "1.0.0",
+  "description": "belajar",
+  "keywords": [],
+  "homepage": "https://github.com/Takemoto23/belajar_Ray#readme",
+  "bugs": {
+    "url": "https://github.com/Takemoto23/belajar_Ray/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Takemoto23/belajar_Ray.git"
+  },
+  "license": "ISC",
+  "author": "Dhirgham",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
